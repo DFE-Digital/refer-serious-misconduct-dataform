@@ -5,6 +5,7 @@ dfeAnalyticsDataform({
     eventSourceName: "prod",
     bqDatasetName: "events_production",
     bqEventsTableName: "events",
+    expirationDays: false,
     urlRegex: "refer-serious-misconduct.education.gov.uk", // re-2 formatted regular expression to use to identify whether a URL is this service's own URL or an external one. If your service only has one domain name set this to 'www.yourdomainname.gov.uk' (without the protocol). If you have more than one use something like '(?i)(www.domain1.gov.uk|www.domain2.gov.uk|www.domain3.gov.uk)',
     hiddenPolicyTagLocation: "projects/refer-serious-misconduct/locations/europe-west2/taxonomies/222536751192641232/policyTags/1060373956414181161",
     dataSchema: [{
