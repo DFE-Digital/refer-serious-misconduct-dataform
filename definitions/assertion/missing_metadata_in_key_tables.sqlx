@@ -1,7 +1,7 @@
 config {
     type: "assertion",
     description: "This assertion checks if our main tables in the Refer Serious Misconduct project are missing metadata information. If this alert fires, either add in the meta description or contact the relevant team to add in the description.",
-    dependencies: []
+    dependencies: ["referral_eligibility_details", ]
 }
 
   -- Dependencies above are to make sure the above tables run before the assertion checks if metadata is missing
