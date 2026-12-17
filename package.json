@@ -1,7 +1,7 @@
 {
     "name": "refer-serious-misconduct",
     "dependencies": {
-        "@dataform/core": "3.1.8",
+        "@dataform/core": "3.2.0",
         "dfe-analytics-dataform": "https://github.com/DFE-Digital/dfe-analytics-dataform/archive/refs/tags/v2.5.0.tar.gz"
     }
 }
